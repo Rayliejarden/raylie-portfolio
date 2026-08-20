@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <rect width="600" height="600" rx="50" fill="#eeecff"/>
+  <circle cx="300" cy="230" r="105" fill="#5b4bdb"/>
+  <path d="M135 520c20-105 88-155 165-155s145 50 165 155" fill="#5b4bdb"/>
+  <text x="300" y="570" text-anchor="middle" font-family="Arial" font-size="28" fill="#4436b4">YOUR PHOTO</text>
+</svg>
